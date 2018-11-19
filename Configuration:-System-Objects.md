@@ -1,5 +1,5 @@
-# Setup
-A custom attribute needs to be created and included in the following system objects:
+Custom attributes are required to be added to _Content_ and _Library Folder_ system object types
+
 ## Content
 1. Create an attribute definition based on below details
 ![](https://github.com/roy-tan/sfra_folder_nav/blob/master/wiki/1_content_showInMenu.png)
@@ -9,7 +9,7 @@ A custom attribute needs to be created and included in the following system obje
 3. Add the attribute definition to this custom attribute grouping
 ![](https://github.com/roy-tan/sfra_folder_nav/blob/master/wiki/3_content_showInMenu.png)
 
-## Library
+## Library Folder
 1. Create 2 attribute definitions based on below details
 ![](https://github.com/roy-tan/sfra_folder_nav/blob/master/wiki/1_folder_showInMenu.png)
 ![](https://github.com/roy-tan/sfra_folder_nav/blob/master/wiki/2_folder_contentAssetID.png)
