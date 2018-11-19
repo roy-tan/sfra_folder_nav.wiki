@@ -1,14 +1,14 @@
 
-# # Overview
-This add-on SFRA cartridge allows merchandisers to create navigation via library folders and content assets![](https://github.com/roy-tan/sfra_folder_nav/blob/master/wiki/top-nav.png)
+# Overview
+This add-on SFRA cartridge allows merchandisers to create navigation via library folders and content assets!(https://github.com/roy-tan/sfra_folder_nav/blob/master/wiki/top-nav.png)
 
-# # Setup
+# Setup
 A custom attribute needs to be created and included in the following system objects:
 ## Content
 1. Create an attribute definition based on below details
-https://github.com/roy-tan/sfra_folder_nav/blob/master/wiki/1_content_showInMenu.png
+(https://github.com/roy-tan/sfra_folder_nav/blob/master/wiki/1_content_showInMenu.png)
 2. Create a custom attribute grouping
-https://github.com/roy-tan/sfra_folder_nav/blob/master/wiki/2_content_custom.png
+(https://github.com/roy-tan/sfra_folder_nav/blob/master/wiki/2_content_custom.png)
 3. Add the attribute definition to this custom attribute grouping
 https://github.com/roy-tan/sfra_folder_nav/blob/master/wiki/3_content_showInMenu.png
 
